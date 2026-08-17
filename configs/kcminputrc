@@ -1,0 +1,11 @@
+[Libinput][7119][2208][HID 1bcf:08a0 Mouse]
+PointerAcceleration=0.000
+PointerAccelerationProfile=1
+
+[Libinput][9011][26214][ydotoold virtual device]
+PointerAcceleration=-1.000
+PointerAccelerationProfile=1
+ScrollFactor=0.75
+
+[Mouse]
+cursorTheme=Bibata-Modern-Ice
